@@ -1,0 +1,404 @@
+2026-09-26 18:59:44,909 INFO    Logged into Odoo as uid=5
+2026-09-26 18:59:44,909 INFO    Listening for the analyzer on 0.0.0.0:5300
+2026-09-26 19:00:52,700 INFO    Analyzer connected from 192.168.3.190
+2026-09-26 19:13:25,676 INFO    Logged into Odoo as uid=5
+2026-09-26 19:13:25,676 INFO    Listening for the analyzer on 0.0.0.0:5300
+2026-09-26 19:13:26,371 INFO    Analyzer connected from 192.168.3.190
+2026-09-26 19:13:35,145 DEBUG   Ignoring stray byte 0x04 while idle
+2026-09-26 19:13:40,380 INFO    Received transmission (658 bytes)
+2026-09-26 19:13:40,380 DEBUG   RAW>>>
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260926190739
+P|1|||||||M
+O|1|42430-74|||R||||||||||Normal||||||||||F
+R|1|^^^CREA^CREATININE PAP|0.34|mg/dl||||F||||20260926190619
+R|2|^^^CALA^CALCIUM ARSENAZ|8.85|mg/dl||||F||||20260926190314
+R|3|^^^URSL^UREA UV SL|18.2|mg/dl||||F||||20260926190553
+R|4|^^^ALSL^ALT/GPT 4+1|39.8|U/I||||F||||20260926190739
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260926190756
+Q|1|^74||ALL||||||||0
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260926190827
+P|1|||||||M
+O|1|42376-71|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|6.34|mmol/l||||F||||20260926190827
+R|2|^^^CREA^CREATININE PAP|0.54|mg/dl||||F||||20260926190552
+L|1|F
+
+2026-09-26 19:13:40,383 INFO    Host query received (worklist request)
+2026-09-26 19:13:40,384 INFO    SAMPLE 42430-74 — 4 result(s)
+2026-09-26 19:13:40,401 INFO    Odoo: created (id=21)
+2026-09-26 19:13:40,401 INFO    SAMPLE 42376-71 — 2 result(s)
+2026-09-26 19:13:40,414 INFO    Odoo: created (id=22)
+2026-09-26 19:13:40,501 INFO    Answered 1 host query (74) with 'no orders': accepted
+2026-09-26 19:13:40,834 INFO    Received transmission (152 bytes)
+2026-09-26 19:13:40,834 DEBUG   RAW>>>
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260926191340
+P|1|||||||M
+O|1|74|||R||||||||||Normal||||||||||I
+R|1|^^^BITO^BILIRUBIN TOTAL|BUSY|mg/dl||||I
+L|1|F
+
+2026-09-26 19:13:40,834 INFO    SAMPLE 74 — 1 result(s)
+2026-09-26 19:13:40,849 INFO    Odoo: created (id=23)
+2026-09-26 19:14:56,983 INFO    Logged into Odoo as uid=5
+2026-09-26 19:14:56,984 INFO    Listening for the analyzer on 0.0.0.0:5300
+2026-09-26 19:14:59,506 INFO    Analyzer connected from 192.168.3.190
+2026-09-27 15:46:24,252 INFO    Logged into Odoo as uid=5
+2026-09-27 15:46:24,252 INFO    Listening for the analyzer on 0.0.0.0:5300
+2026-09-27 15:51:41,060 INFO    Analyzer connected from 192.168.3.190
+2026-09-27 15:55:05,779 INFO    Logged into Odoo as uid=5
+2026-09-27 15:55:05,779 INFO    Listening for the analyzer on 0.0.0.0:5300
+2026-09-27 15:55:08,041 INFO    Analyzer connected from 192.168.3.190
+2026-09-27 15:57:16,920 INFO    New connection from 192.168.3.190 replaces the previous one
+2026-09-27 15:57:16,921 INFO    Analyzer connected from 192.168.3.190
+2026-09-27 15:57:16,922 INFO    Analyzer 192.168.3.190 disconnected (peer closed the connection)
+2026-09-27 15:58:26,504 INFO    Received transmission (329 bytes)
+2026-09-27 15:58:26,504 DEBUG   RAW>>>
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+Q|1|^42491 / 24||ALL||||||||0
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+Q|1|^42468 / 13||ALL||||||||0
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+P|1
+O|1||BLANK||R||||||||||||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|-0.0014|mmol/l||||F||||20260927124707
+L|1|F
+
+2026-09-27 15:58:26,512 INFO    Host query received (worklist request)
+2026-09-27 15:58:26,512 INFO    Host query received (worklist request)
+2026-09-27 15:58:26,512 INFO    SAMPLE BLANK — 1 result(s)
+2026-09-27 15:58:26,896 INFO    Odoo: created (id=24)
+2026-09-27 15:58:26,896 WARNING Analyzer did not accept ENQ (b'\x05'), retrying
+2026-09-27 15:58:31,274 INFO    New connection from 192.168.3.190 replaces the previous one
+2026-09-27 15:58:31,274 INFO    Analyzer connected from 192.168.3.190
+2026-09-27 15:58:36,900 INFO    Analyzer 192.168.3.190 disconnected ([Errno 32] Broken pipe)
+2026-09-27 15:58:42,941 DEBUG   Ignoring stray byte 0x04 while idle
+2026-09-27 15:58:49,197 INFO    Received transmission (2996 bytes)
+2026-09-27 15:58:49,197 DEBUG   RAW>>>
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+P|1|||||||M
+O|1|42476 / 11|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|6.11|mmol/l||||F||||20260927124734
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+P|1
+O|1||BLANK||R||||||||||||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|0.0002|mmol/l||||F||||20260927124828
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+P|1|||||||M
+O|1|42474 / 18|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|7.26|mmol/l||||F||||20260927124828
+R|2|^^^CREA^CREATININE PAP|0.71|mg/dl||||F||||20260927124552
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+P|1|||||||M
+O|1|42482 / 20|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|9.03|mmol/l||||F||||20260927124922
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+P|1|||||||M
+O|1|42469 / 21|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|11.59|mmol/l||||F||||20260927124949
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+P|1|||||||M
+O|1|42495 / 22|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|12.43|mmol/l||||F||||20260927125016
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+P|1|||||||M
+O|1|42468 / 13|||R||||||||||Normal||||||||||F
+R|1|^^^ALSL^ALT/GPT 4+1|42.9|U/I||||F||||20260927125613
+R|2|^^^ASSL^AST/GOT 4+1 SL|22.5|U/I||||F||||20260927125640
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+P|1|||||||M
+O|1|42491 / 24|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|5.30|mmol/l||||F||||20260927125822
+R|2|^^^CREA^CREATININE PAP|0.42|mg/dl||||F||||20260927125546
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+Q|1|^42505 / 25||ALL||||||||0
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+Q|1|^42503 / 28||ALL||||||||0
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+Q|1|^42507 / 27||ALL||||||||0
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+Q|1|^42504 / 29||ALL||||||||0
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+P|1|||||||M
+O|1|42503 / 28|||R||||||||||Normal||||||||||F
+R|1|^^^CREA^CREATININE PAP|0.77|mg/dl||||F||||20260927132356
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+P|1|||||||M
+O|1|42507 / 27|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|14.02|mmol/l||||F||||20260927132537
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+P|1|||||||M
+O|1|42504 / 29|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|> 22.20|mmol/l||>^X||F||||20260927132605
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+P|1|||||||M
+O|1|42505 / 25|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|5.29|mmol/l||||F||||20260927132631
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+Q|1|^42519-||ALL||||||||0
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+Q|1|^42519-37||ALL||||||||0
+L|1|F
+H|\^&|||^4.3.13||||1.5|||P|LIS2-A|20260927155829
+P|1|||||||M
+O|1|42519-37|||R||||||||||Normal||||||||||F
+R|1|^^^ALSL^ALT/GPT 4+1|15.0|U/I||||F||||20260927154504
+R|2|^^^ASSL^AST/GOT 4+1 SL|24.2|U/I||||F||||20260927154530
+L|1|F
+
+2026-09-27 15:58:49,199 INFO    Host query received (worklist request)
+2026-09-27 15:58:49,199 INFO    Host query received (worklist request)
+2026-09-27 15:58:49,199 INFO    Host query received (worklist request)
+2026-09-27 15:58:49,199 INFO    Host query received (worklist request)
+2026-09-27 15:58:49,200 INFO    Host query received (worklist request)
+2026-09-27 15:58:49,200 INFO    Host query received (worklist request)
+2026-09-27 15:58:49,200 INFO    SAMPLE 42476 / 11 — 1 result(s)
+2026-09-27 15:58:49,215 INFO    Odoo: created (id=25)
+2026-09-27 15:58:49,215 INFO    SAMPLE BLANK — 1 result(s)
+2026-09-27 15:58:49,226 INFO    Odoo: created (id=26)
+2026-09-27 15:58:49,226 INFO    SAMPLE 42474 / 18 — 2 result(s)
+2026-09-27 15:58:49,240 INFO    Odoo: created (id=27)
+2026-09-27 15:58:49,240 INFO    SAMPLE 42482 / 20 — 1 result(s)
+2026-09-27 15:58:49,252 INFO    Odoo: created (id=28)
+2026-09-27 15:58:49,252 INFO    SAMPLE 42469 / 21 — 1 result(s)
+2026-09-27 15:58:49,263 INFO    Odoo: created (id=29)
+2026-09-27 15:58:49,263 INFO    SAMPLE 42495 / 22 — 1 result(s)
+2026-09-27 15:58:49,275 INFO    Odoo: created (id=30)
+2026-09-27 15:58:49,275 INFO    SAMPLE 42468 / 13 — 2 result(s)
+2026-09-27 15:58:49,286 INFO    Odoo: created (id=31)
+2026-09-27 15:58:49,286 INFO    SAMPLE 42491 / 24 — 2 result(s)
+2026-09-27 15:58:49,297 INFO    Odoo: created (id=32)
+2026-09-27 15:58:49,297 INFO    SAMPLE 42503 / 28 — 1 result(s)
+2026-09-27 15:58:49,307 INFO    Odoo: created (id=33)
+2026-09-27 15:58:49,307 INFO    SAMPLE 42507 / 27 — 1 result(s)
+2026-09-27 15:58:49,316 INFO    Odoo: created (id=34)
+2026-09-27 15:58:49,316 INFO    SAMPLE 42504 / 29 — 1 result(s)
+2026-09-27 15:58:49,326 INFO    Odoo: created (id=35)
+2026-09-27 15:58:49,326 INFO    SAMPLE 42505 / 25 — 1 result(s)
+2026-09-27 15:58:49,336 INFO    Odoo: created (id=36)
+2026-09-27 15:58:49,336 INFO    SAMPLE 42519-37 — 2 result(s)
+2026-09-27 15:58:49,345 INFO    Odoo: created (id=37)
+2026-09-27 15:58:49,820 INFO    Answered 6 host queries (42505 / 25, 42503 / 28, 42507 / 27, 42504 / 29, 42519-, 42519-37) with 'no orders': NOT accepted
+2026-09-27 15:58:50,069 INFO    Received transmission (355 bytes)
+2026-09-27 15:58:50,069 DEBUG   RAW>>>
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260927155852
+P|1|||||||M
+O|1|42505 / 25|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|5.29|mmol/l||||F||||20260927132631
+L|1|F
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260927155852
+P|1|||||||M
+O|1|42503 / 28|||R||||||||||Normal||||||||||F
+R|1|^^^CREA^CREATININE PAP|0.77|mg/dl||||F||||20260927132356
+L|1|F
+
+2026-09-27 15:58:50,070 INFO    SAMPLE 42505 / 25 — 1 result(s)
+2026-09-27 15:58:50,079 INFO    Odoo: duplicate (id=36)
+2026-09-27 15:58:50,079 INFO    SAMPLE 42503 / 28 — 1 result(s)
+2026-09-27 15:58:50,085 INFO    Odoo: duplicate (id=33)
+2026-09-27 16:01:53,172 INFO    Logged into Odoo as uid=5
+2026-09-27 16:01:53,173 INFO    Listening for the analyzer on 0.0.0.0:5300
+2026-09-27 16:01:56,143 INFO    Analyzer connected from 192.168.3.190
+2026-09-27 16:08:38,521 INFO    Logged into Odoo as uid=5
+2026-09-27 16:08:38,521 INFO    Listening for the analyzer on 0.0.0.0:5300
+2026-09-27 16:08:43,686 INFO    Analyzer connected from 192.168.3.190
+2026-09-27 16:08:49,805 INFO    Sent result request for 42464 / 4 (status F): accepted
+2026-09-27 16:08:50,055 INFO    Received transmission (177 bytes)
+2026-09-27 16:08:50,055 DEBUG   RAW>>>
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260927160852
+P|1|||||||M
+O|1|42464 / 4|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|8.55|mmol/l||||F||||20260927112215
+L|1|F
+
+2026-09-27 16:08:50,058 INFO    SAMPLE 42464 / 4 — 1 result(s)
+2026-09-27 16:08:50,071 INFO    Odoo: created (id=38)
+2026-09-27 16:10:42,241 INFO    Sent result request for 42470 / 9 (status F): accepted
+2026-09-27 16:10:42,489 INFO    Received transmission (177 bytes)
+2026-09-27 16:10:42,489 DEBUG   RAW>>>
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260927161045
+P|1|||||||M
+O|1|42470 / 9|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|6.32|mmol/l||||F||||20260927112457
+L|1|F
+
+2026-09-27 16:10:42,489 INFO    SAMPLE 42470 / 9 — 1 result(s)
+2026-09-27 16:10:42,505 INFO    Odoo: created (id=39)
+2026-09-27 16:16:50,775 INFO    Sent result request for 74 (status F): accepted
+2026-09-27 16:16:50,962 INFO    Received transmission (170 bytes)
+2026-09-27 16:16:50,962 DEBUG   RAW>>>
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260927161653
+P|1|||||||M
+O|1|74|||R||||||||||Normal||||||||||F
+R|1|^^^BITO^BILIRUBIN TOTAL|0.27|mg/dl||||F||||20260926192225
+L|1|F
+
+2026-09-27 16:16:50,962 INFO    SAMPLE 74 — 1 result(s)
+2026-09-27 16:16:50,985 INFO    Odoo: created (id=40)
+2026-09-27 16:18:55,146 INFO    Sent result request for 42363-2-h (status F): accepted
+2026-09-27 16:18:55,396 INFO    Received transmission (178 bytes)
+2026-09-27 16:18:55,396 DEBUG   RAW>>>
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260927161858
+P|1|||||||M
+O|1|42363-2-h|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|10.40|mmol/l||||F||||20260926171722
+L|1|F
+
+2026-09-27 16:18:55,396 INFO    SAMPLE 42363-2-h — 1 result(s)
+2026-09-27 16:18:55,412 INFO    Odoo: created (id=41)
+2026-09-27 16:20:19,583 INFO    Sent result request for 42385 / 31 (status F): accepted
+2026-09-27 16:20:19,831 INFO    Received transmission (239 bytes)
+2026-09-27 16:20:19,832 DEBUG   RAW>>>
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260927162022
+P|1|||||||M
+O|1|42385 / 31|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|4.57|mmol/l||||F||||20260926162301
+R|2|^^^CREA^CREATININE PAP|0.74|mg/dl||||F||||20260926162025
+L|1|F
+
+2026-09-27 16:20:19,832 INFO    SAMPLE 42385 / 31 — 2 result(s)
+2026-09-27 16:20:19,847 INFO    Odoo: created (id=42)
+2026-09-27 16:26:03,107 WARNING Analyzer did not accept ENQ (b''), retrying
+2026-09-27 16:26:28,118 WARNING Analyzer did not accept ENQ (b''), retrying
+2026-09-27 16:26:38,124 INFO    Analyzer 192.168.3.190 disconnected ([Errno 32] Broken pipe)
+2026-09-27 16:29:43,789 WARNING Could not reach Odoo at startup (<urlopen error [Errno 61] Connection refused>). Results will be spooled until it comes back.
+2026-09-27 16:29:43,790 INFO    Listening for the analyzer on 0.0.0.0:5300
+2026-09-27 16:33:10,079 WARNING Could not reach Odoo at startup (<urlopen error [Errno 61] Connection refused>). Results will be spooled until it comes back.
+2026-09-27 16:33:10,079 INFO    Listening for the analyzer on 0.0.0.0:5300
+2026-09-27 16:37:25,313 INFO    Analyzer connected from 192.168.3.190
+2026-09-27 16:37:27,555 INFO    Sent result request for 42448-01 (status F), 42448-01 (status F), 42341 / 12 (status F): interrupted
+2026-09-27 16:37:27,867 INFO    Received transmission (641 bytes)
+2026-09-27 16:37:27,868 DEBUG   RAW>>>
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260927163728
+P|1|||||||M
+O|1|42448-01|||R||||||||||Normal||||||||||F
+R|1|^^^CREA^CREATININE PAP|1.36|mg/dl||||F||||20260927013615
+R|2|^^^ALSL^ALT/GPT 4+1|42.3|U/I||||F||||20260927013642
+L|1|F
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260927163728
+P|1|||||||M
+O|1|42448-01|||R||||||||||Normal||||||||||F
+R|1|^^^CREA^CREATININE PAP|1.36|mg/dl||||F||||20260927013615
+R|2|^^^ALSL^ALT/GPT 4+1|42.3|U/I||||F||||20260927013642
+L|1|F
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260927163728
+P|1|||||||M
+O|1|42341 / 12|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|11.70|mmol/l||||F||||20260926141108
+L|1|F
+
+2026-09-27 16:37:27,876 INFO    SAMPLE 42448-01 — 2 result(s)
+2026-09-27 16:37:28,290 INFO    Logged into Odoo as uid=5
+2026-09-27 16:37:28,312 INFO    Odoo: created (id=43)
+2026-09-27 16:37:28,312 INFO    SAMPLE 42448-01 — 2 result(s)
+2026-09-27 16:37:28,320 INFO    Odoo: duplicate (id=43)
+2026-09-27 16:37:28,320 INFO    SAMPLE 42341 / 12 — 1 result(s)
+2026-09-27 16:37:28,334 INFO    Odoo: created (id=44)
+2026-09-27 16:37:58,429 INFO    Sent result request for 42332 / 3F (status F): accepted
+2026-09-27 16:37:58,681 INFO    Received transmission (592 bytes)
+2026-09-27 16:37:58,681 DEBUG   RAW>>>
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260927163759
+P|1|||||||M
+O|1|42332 / 3F|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|18.80|mmol/l||||F||||20260926140208
+R|2|^^^CREA^CREATININE PAP|1.21|mg/dl||||F||||20260926135932
+R|3|^^^CHSL^CHOLESTEROL SL|249|mg/dl|^0^190|H^N+||F||||20260926135252
+R|4|^^^CHDL^HDL CHOL|23|mg/dl||||F||||20260926135907
+R|5|^^^TGML^TRIGLICERIDES|439|mg/dl||||F||||20260926140357
+R|6|^^^CLDL^LDL Chol.|189|mg/dl||||F||||20260926140423
+R|7|^^^ALSL^ALT/GPT 4+1|13.9|U/I||||F||||20260926140148
+R|8|^^^ASSL^AST/GOT 4+1 SL|16.9|U/I||||F||||20260926140215
+L|1|F
+
+2026-09-27 16:37:58,682 INFO    SAMPLE 42332 / 3F — 8 result(s)
+2026-09-27 16:37:58,700 INFO    Odoo: created (id=45)
+2026-09-27 16:40:48,866 INFO    Sent result request for 42384 / 27 (status F): accepted
+2026-09-27 16:40:49,053 INFO    Received transmission (239 bytes)
+2026-09-27 16:40:49,054 DEBUG   RAW>>>
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260927164049
+P|1|||||||M
+O|1|42384 / 27|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|6.40|mmol/l||||F||||20260926152531
+R|2|^^^CREA^CREATININE PAP|0.88|mg/dl||||F||||20260926152254
+L|1|F
+
+2026-09-27 16:40:49,054 INFO    SAMPLE 42384 / 27 — 2 result(s)
+2026-09-27 16:40:49,070 INFO    Odoo: created (id=46)
+2026-09-27 16:44:42,102 INFO    Analyzer 192.168.3.190 disconnected (peer closed the connection)
+2026-09-27 16:57:30,630 INFO    Analyzer connected from 192.168.3.190
+2026-09-27 16:57:33,013 INFO    Sent result request for 42367 / 17 (status F), 42367 / 17 (status F), 42367 / 17 (status F), 42367 / 17 (status F), 42367 / 17 (status F), 42367 / 17 (status F): interrupted
+2026-09-27 16:57:33,388 INFO    Received transmission (712 bytes)
+2026-09-27 16:57:33,389 DEBUG   RAW>>>
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260927165733
+P|1|||||||M
+O|1|42367 / 17|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|8.31|mmol/l||||F||||20260926152154
+L|1|F
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260927165733
+P|1|||||||M
+O|1|42367 / 17|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|8.31|mmol/l||||F||||20260926152154
+L|1|F
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260927165733
+P|1|||||||M
+O|1|42367 / 17|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|8.31|mmol/l||||F||||20260926152154
+L|1|F
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260927165733
+P|1|||||||M
+O|1|42367 / 17|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|8.31|mmol/l||||F||||20260926152154
+L|1|F
+
+2026-09-27 16:57:33,390 INFO    SAMPLE 42367 / 17 — 1 result(s)
+2026-09-27 16:57:33,425 INFO    Odoo: created (id=47)
+2026-09-27 16:57:33,425 INFO    SAMPLE 42367 / 17 — 1 result(s)
+2026-09-27 16:57:33,432 INFO    Odoo: duplicate (id=47)
+2026-09-27 16:57:33,432 INFO    SAMPLE 42367 / 17 — 1 result(s)
+2026-09-27 16:57:33,439 INFO    Odoo: duplicate (id=47)
+2026-09-27 16:57:33,440 INFO    SAMPLE 42367 / 17 — 1 result(s)
+2026-09-27 16:57:33,445 INFO    Odoo: duplicate (id=47)
+2026-09-27 16:57:33,575 INFO    Received transmission (178 bytes)
+2026-09-27 16:57:33,575 DEBUG   RAW>>>
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260927165733
+P|1|||||||M
+O|1|42367 / 17|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|8.31|mmol/l||||F||||20260926152154
+L|1|F
+
+2026-09-27 16:57:33,576 INFO    SAMPLE 42367 / 17 — 1 result(s)
+2026-09-27 16:57:33,584 INFO    Odoo: duplicate (id=47)
+2026-09-27 16:58:24,945 INFO    New connection from 192.168.3.190 replaces the previous one
+2026-09-27 16:58:24,945 INFO    Analyzer connected from 192.168.3.190
+2026-09-27 16:58:24,945 INFO    Analyzer 192.168.3.190 disconnected (peer closed the connection)
+2026-09-27 17:00:33,202 INFO    Sent result request for 42334 / 4 (status F): accepted
+2026-09-27 17:00:33,516 INFO    Received transmission (177 bytes)
+2026-09-27 17:00:33,516 DEBUG   RAW>>>
+H|\^&|||^4.3.13||||1.5|LIS||P|LIS2-A|20260927170034
+P|1|||||||M
+O|1|42334 / 4|||R||||||||||Normal||||||||||F
+R|1|^^^GPSL^Glucose PAP SL|6.05|mmol/l||||F||||20260926140544
+L|1|F
+
+2026-09-27 17:00:33,517 INFO    SAMPLE 42334 / 4 — 1 result(s)
+2026-09-27 17:00:33,547 INFO    Odoo: created (id=48)
